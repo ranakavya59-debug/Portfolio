@@ -1,0 +1,248 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #eef5f9;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+h1{
+    color: navy;
+    text-align: center;
+}
+
+h2{
+    color: darkgreen;
+}
+
+p{
+    font-size: 16px;
+}
+
+img{
+    width: 200px;
+    border: 3px solid black;
+    border-radius:20px;
+    box-shadow: 5px 5px 10px gray;
+    transition: 0.3s;
+}
+
+ul{
+    background-color: white;
+    padding: 15px;
+}
+
+.main-heading{
+    text-align: center;
+    color: darkblue;
+    background-color: #f8fcff;
+    width: fit-content;
+    margin: 20px auto;
+    padding: 15px 40px;
+    border-radius: 15px;
+    border: 3px solid #4A90E2;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+.main-heading:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.section-title{
+    color: darkgreen;
+    border-bottom: 2px solid darkgreen;
+    padding-bottom: 5px;
+}
+.profile-section{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.skills-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+    padding-left: 0;
+}
+h2{
+    clear: both;
+}
+.skills-list li{
+    background-color: lightblue;
+    padding: 20px 25px;
+    border-radius: 12px;
+    font-weight: bold;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.section-title{
+    margin-top: 30px;
+}
+.skills-list li:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+    background-color: #87CEEB;
+}
+hr{
+    border: none;
+    border-top: 2px solid black;
+}
+h3{
+    color: darkgreen;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+.about-box{
+    background-color: #e6f7ff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+.about-box:hover{
+    transform: scale(1.02);
+    background-color: #d6f0ff;
+    cursor: pointer;
+}
+.edu-box,
+.contact-box{
+    background-color: #e6f7ff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.edu-box:hover,
+.contact-box:hover{
+    transform: scale(1.02);
+    background-color: #d6f0ff;
+    cursor: pointer;
+}
+.profile-card{
+    background-color: #eaf6fb;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    width: 200px;
+}
+
+.profile-card h3{
+    color: darkblue;
+    margin-bottom: 10px;
+}
+
+.profile-card p{
+    margin: 8px 0;
+}
+.left-profile{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+@media (max-width: 768px){
+
+    .profile-section{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skills-list{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .about-box{
+        width: 90%;
+    }
+
+    .left-profile{
+        width: 100%;
+        align-items: center;
+    }
+
+}
+@media (max-width: 480px){
+
+    body{
+        padding: 10px;
+    }
+
+    img{
+        width: 150px;
+    }
+
+    h1{
+        font-size: 28px;
+    }
+
+    h2{
+        font-size: 24px;
+    }
+
+    .profile-card{
+        width: 90%;
+    }
+
+    .about-box{
+        width: 95%;
+        padding: 15px;
+    }
+
+    .skills-list{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skills-list li{
+        width: 80%;
+        text-align: center;
+    }
+
+    .contact-box{
+        width: 90%;
+        margin: 15px auto;
+    }
+}
+.dark-mode{
+    background-color: #222;
+    color: white;
+}
+.dark-mode .about-box{
+    background-color: #333;
+    color: white;
+}
+
+.dark-mode .profile-card{
+    background-color: #333;
+    color: white;
+}
+
+.dark-mode .edu-box{
+    background-color: #333;
+    color: white;
+}
+
+.dark-mode .contact-box{
+    background-color: #333;
+    color: white;
+}
+
+.dark-mode .skills-list li{
+    background-color: #444;
+    color: white;
+}
+.skills-list li.active-skill{
+    background-color: yellow !important;
+    color: black !important;
+    border: 3px solid red !important;
+}
+.image-effect{
+    width: 250px;
+    border: 5px solid red;
+    border-radius: 50%;
+}

@@ -1,36 +1,136 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
     <title>Kavya Rana Profile</title>
 </head>
 <body>
 
-    <h1>Kavya Rana</h1>
 
-    <img src="MyPhoto.jpeg" alt="My Photo" width="200">
+    <div class="profile-section">
+    <div class="left-profile">
 
-    <h2>About Me</h2>
+<button id="welcomeBtn">Welcome Me</button>
+<p id="welcomeMessage"></p>
+<button id="themeBtn">Toggle Theme</button>
+
+<br><br>
+
+<input type="text" id="nameInput" placeholder="Enter Your Name">
+
+<button id="greetBtn">Greet</button>
+
+<p id="greeting"></p>
+<button id="bgBtn">Change Background</button>
+<h3>Live Character Counter</h3>
+
+<textarea id="messageBox" rows="4" cols="30"></textarea>
+
+<p id="charCount">Characters Typed: 0</p>
+<h3>Contact Form</h3>
+
+<input type="text" id="contactName" placeholder="Enter Your Name">
+
+<button id="submitBtn">Submit</button>
+
+<p id="formMessage"></p>
+
+<img id="profileImage" src="profile.jpg.jpeg" alt="My Photo" width="200">
+<button id="imageBtn">Image Effect</button>
+
+    <div class="profile-card">
+        <h3>👤 Kavya Rana</h3>
+        <p>🎓 B.Tech CSE Student</p>
+        <p>📍 UPES, Dehradun, India</p>
+    </div>
+
+</div>
+    <div>
+        <h2 class="section-title"> 👤About Me</h2>
+
+<button id="aboutBtn">Show / Hide About Me</button>
+
+<div id="aboutSection">
+
+<div class="about-box">
     <p>
-        I am a B.Tech Computer Science Engineering student at UPES. I am interested in programming, web development, learning new technologies and gain new experiences.
+        I am a B.Tech Computer Science Engineering student at UPES with a strong interest in programming and web development. I enjoy learning new technologies and improving my technical skills through practical projects. I am a quick learner, a team player, and always eager to explore new opportunities that help me grow both personally and professionally. My goal is to build a successful career in the field of technology and software development.
     </p>
+</div>
 
-    <h2>Skills</h2>
-    <ul>
-        <li>C Programming</li>
-        <li>Java</li>
-        <li>HTML</li>
-        <li>Python</li>
-        <li>Problem Solving</li>
-    </ul>
+<div class="about-box">
+    <p>
+        Apart from academics, I am passionate about sports and have represented at the Open National Level in Football and at the State Level in Arm Wrestling. These experiences have helped me develop discipline, teamwork, dedication, and a competitive mindset. I am always eager to learn new things and take on challenges that help me grow both personally and professionally.
+    </p>
+</div>
+</div>
+    </div>
+</div>
 
-    <h2>Educational Background</h2>
+    <h2 class="section-title">⚡ Skills</h2>
+
+<h3>💻 Technical Skills</h3>
+
+<ul class="skills-list">
+   <li class="skill">🅲 C Programming</li>
+<li class="skill">☕ Java</li>
+<li class="skill">🌐 HTML</li>
+<li class="skill">🐍 Python</li>
+<li class="skill">🗄️ DBMS</li>
+    
+</ul>
+
+<h3>👥 Soft Skills</h3>
+
+<ul class="skills-list" id="skillsList">
+    
+   <li class="skill">🤝 Teamwork</li>
+<li class="skill">💬 Communication</li>
+<li class="skill">⏰ Time Management</li>
+<li class="skill">🧩 Problem Solving</li>
+</ul>
+
+<!-- PASTE HERE -->
+
+<h2 class="section-title"> 💡Projects</h2>
+
+<ul class="skills-list">
+    <li> 🧮Calculator Application</li>
+    <li> 🔐Admin/User Login System</li>
+    <li> ☕Java OOPS + MySQL Project</li>
+</ul>
+<h2>Portfolio Stats</h2>
+
+<button id="statsBtn">Show Stats</button>
+
+<div id="statsSection" style="display:none;">
+
+    <p>Projects: 3</p>
+    <p>Skills: 9</p>
+    <p>Experience: 1 Year</p>
+
+</div>
+ 
+    <h2>🎓Educational Background</h2>
+   <div class="edu-box">
     <p>
         I've completed my 10th and 12th from Army Public School and currently I'm Pursuing B.Tech CSE from UPES.
     </p>
-
+</div>
+<hr>
     <h2>Contact Information</h2>
-    <p>Email: ranakavya59@gmail.com</p>
-    <p>Phone: 9027838026</p>
+   <div class="contact-box">
+    📧 Email: ranakavya59@gmail.com
+</div>
 
+<div class="contact-box">
+    📞 Phone: 9027838026
+</div>
+<footer>
+    <p>© 2026 Kavya Rana | All Rights Reserved</p>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
